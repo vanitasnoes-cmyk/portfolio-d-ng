@@ -1,0 +1,84 @@
+const steps = [
+      // Case 0 (B├ái 1)
+      [
+        { text: "1. Mß╗ƒ File Explorer: Nhß║Ñn tß╗ò hß╗úp ph├¡m Windows + E hoß║╖c nhß║Ñp v├áo biß╗âu t╞░ß╗úng th╞░ mß╗Ñc m├áu v├áng tr├¬n thanh t├íc vß╗Ñ." },
+        { text: "2. Truy cß║¡p ß╗ò ─æ─⌐a/th╞░ mß╗Ñc: ß╗₧ cß╗Öt b├¬n tr├íi, nhß║Ñp v├áo This PC, sau ─æ├│ nhß║Ñp ─æ├║p v├áo mß╗Öt ß╗ò ─æ─⌐a kh├┤ng phß║úi ß╗ò hß╗ç thß╗æng (v├¡ dß╗Ñ: ß╗ò D: hoß║╖c E:). Nß║┐u chß╗ë c├│ ß╗ò C:, h├úy v├áo th╞░ mß╗Ñc Documents." },
+        { text: "3. Tß║ío th╞░ mß╗Ñc mß╗¢i: Nhß║Ñp chuß╗Öt phß║úi v├áo mß╗Öt khoß║úng trß╗æng -> chß╗ìn New -> Folder. ─Éß║╖t t├¬n th╞░ mß╗Ñc l├á ThucHanh_LuuDucAnh. Nhß║Ñn Enter." },
+        { text: "4. V├áo th╞░ mß╗Ñc vß╗½a tß║ío: Nhß║Ñp ─æ├║p v├áo th╞░ mß╗Ñc ThucHanh_LuuDucAnh." },
+        { text: "5. Tß║ío tß╗çp tin v─ân bß║ún: Nhß║Ñp chuß╗Öt phß║úi v├áo khoß║úng trß╗æng -> New -> Text Document. ─Éß║╖t t├¬n l├á GhiChu.txt. Nhß║Ñn Enter." },
+        { text: "6. ─Éß╗òi t├¬n tß╗çp tin: Nhß║Ñp chuß╗Öt phß║úi v├áo tß╗çp GhiChu.txt -> chß╗ìn Rename. ─Éß╗òi t├¬n th├ánh GhiChuQuanTrong.txt. Nhß║Ñn Enter." },
+        { text: "7. Tß║ío th╞░ mß╗Ñc con: Trong th╞░ mß╗Ñc ThucHanh_LuuDucAnh, nhß║Ñp chuß╗Öt phß║úi -> New -> Folder. ─Éß║╖t t├¬n l├á TaiLieu." },
+        { text: "8. Sao ch├⌐p tß╗çp tin (Copy & Paste): Nhß║Ñp chuß╗Öt phß║úi v├áo tß╗çp GhiChuQuanTrong.txt -> chß╗ìn Copy (hoß║╖c chß╗ìn tß╗çp rß╗ôi nhß║Ñn Ctrl + C). Nhß║Ñp ─æ├║p v├áo th╞░ mß╗Ñc TaiLieu, nhß║Ñp chuß╗Öt phß║úi v├áo khoß║úng trß╗æng b├¬n trong -> chß╗ìn Paste (hoß║╖c nhß║Ñn Ctrl + V). B├óy giß╗¥ bß║ín c├│ mß╗Öt bß║ún sao cß╗ºa tß╗çp trong th╞░ mß╗Ñc TaiLieu." },
+        { text: "9. Di chuyß╗ân tß╗çp tin (Cut & Paste): Quay lß║íi th╞░ mß╗Ñc ThucHanh_LuuDucAnh. Tß║ío mß╗Öt tß╗çp mß╗¢i t├¬n l├á DiChuyen.txt. Nhß║Ñp chuß╗Öt phß║úi v├áo tß╗çp DiChuyen.txt -> chß╗ìn Cut (hoß║╖c chß╗ìn tß╗çp rß╗ôi nhß║Ñn Ctrl + X). Nhß║Ñp ─æ├║p v├áo th╞░ mß╗Ñc TaiLieu, nhß║Ñp chuß╗Öt phß║úi v├áo khoß║úng trß╗æng -> chß╗ìn Paste (hoß║╖c nhß║Ñn Ctrl + V). Tß╗çp gß╗æc ─æ├ú biß║┐n mß║Ñt khß╗Åi vß╗ï tr├¡ c┼⌐ v├á chß╗ë c├▓n ß╗ƒ vß╗ï tr├¡ mß╗¢i." },
+        { text: "10. X├│a tß╗çp tin: Trong th╞░ mß╗Ñc TaiLieu, nhß║Ñp chuß╗Öt phß║úi v├áo tß╗çp GhiChuQuanTrong.txt -> chß╗ìn Delete. Tß╗çp sß║╜ ─æ╞░ß╗úc chuyß╗ân v├áo Th├╣ng r├íc (Recycle Bin)." },
+        { text: "11. X├│a v─⌐nh viß╗àn: Chß╗ìn tß╗çp DiChuyen.txt, nhß║Ñn giß╗» ph├¡m Shift v├á nhß║Ñn ph├¡m Delete. Mß╗Öt cß║únh b├ío sß║╜ hiß╗çn ra. Nß║┐u ─æß╗ông ├╜, tß╗çp sß║╜ bß╗ï x├│a v─⌐nh viß╗àn m├á kh├┤ng qua Th├╣ng r├íc." },
+        { text: "12. Kh├┤i phß╗Ñc tß╗½ Th├╣ng r├íc (T├╣y chß╗ìn): T├¼m biß╗âu t╞░ß╗úng Recycle Bin tr├¬n m├án h├¼nh nß╗ün, nhß║Ñp ─æ├║p ─æß╗â mß╗ƒ. T├¼m tß╗çp GhiChuQuanTrong.txt ─æ├ú x├│a, nhß║Ñp chuß╗Öt phß║úi v├áo n├│ v├á chß╗ìn Restore. Tß╗çp sß║╜ quay trß╗ƒ lß║íi vß╗ï tr├¡ ban ─æß║ºu." }
+      ],
+      // Case 1 (B├ái 2)
+      [
+        { text: "1. Khß╗ƒi ─æß╗Öng tr├¼nh duyß╗çt web: Nhß║Ñp ─æ├║p mß╗ƒ Google Chrome hoß║╖c Microsoft Edge tr├¬n m├án h├¼nh m├íy t├¡nh." },
+        { text: "2. Truy cß║¡p Google Scholar: Nhß║¡p ─æß╗ïa chß╗ë scholar.google.com v├áo thanh ─æß╗ïa chß╗ë v├á nhß║Ñn Enter ─æß╗â v├áo th╞░ viß╗çn hß╗ìc thuß║¡t." },
+        { text: "3. X├óy dß╗▒ng biß╗âu thß╗⌐c t├¼m kiß║┐m Boolean n├óng cao: Kß║┐t hß╗úp c├íc to├ín tß╗¡ logic ─æß╗â lß╗ìc sß║ích kß║┐t quß║ú: ('Artificial Intelligence' OR 'AI') AND 'medical diagnosis' AND 'machine learning' AND 'medical imaging'." },
+        { text: "4. Thß╗▒c hiß╗çn lß╗çnh truy vß║Ñn: D├ín biß╗âu thß╗⌐c Boolean v├áo thanh c├┤ng cß╗Ñ t├¼m kiß║┐m v├á nhß║Ñn Enter." },
+        { text: "5. Lß╗ìc kß║┐t quß║ú theo thß╗¥i gian cß║¡p nhß║¡t: Sß╗¡ dß╗Ñng thanh lß╗ìc thß╗¥i gian ß╗ƒ menu b├¬n tr├íi ─æß╗â giß╗¢i hß║ín c├íc t├ái liß╗çu nghi├¬n cß╗⌐u y khoa xuß║Ñt bß║ún tß╗½ n─âm 2017 ─æß║┐n n─âm 2024." },
+        { text: "6. Khß║úo s├ít danh s├ích b├ái b├ío: L╞░ß╗¢t qua h├áng tr─âm kß║┐t quß║ú, lß╗ìc ra c├íc tß║íp ch├¡ y hß╗ìc ch├¡nh thß╗æng c├│ tß║ºm ß║únh h╞░ß╗ƒng lß╗¢n nh╞░ Nature Medicine, The Lancet, JMIR v├á WHO." },
+        { text: "7. Tr├¡ch xuß║Ñt th├┤ng tin hß╗ìc thuß║¡t: Ghi lß║íi c├íc si├¬u dß╗» liß╗çu cß║ºn thiß║┐t cß╗ºa 11 b├ái viß║┐t gß╗ôm: T├íc giß║ú, Nh├á xuß║Ñt bß║ún khoa hß╗ìc, Ph╞░╞íng ph├íp thß╗▒c nghiß╗çm, Sß╗æ l╞░ß╗úng tr├¡ch dß║½n v├á N─âm xuß║Ñt bß║ún." },
+        { text: "8. Thiß║┐t lß║¡p bß║úng thß║⌐m ─æß╗ïnh ─æß╗Ö tin cß║¡y: Nhß║¡p danh s├ích 11 t├ái liß╗çu v├áo bß║úng ─æ├ính gi├í. Chß║Ñm ─æiß╗âm ─æß╗Ö tin cß║¡y dß╗▒a tr├¬n 5 ti├¬u ch├¡ chuß║⌐n h├│a cß╗ºa VNU-UMP." },
+        { text: "9. Tß║úi t├ái liß╗çu bß║ún ─æß║ºy ─æß╗º (PDF Full-text): Nhß║Ñp v├áo c├íc li├¬n kß║┐t PDF b├¬n phß║úi kß║┐t quß║ú t├¼m kiß║┐m ─æß╗â tß║úi 11 t├ái liß╗çu nghi├¬n cß╗⌐u gß╗æc vß╗ü th╞░ mß╗Ñc l╞░u trß╗»." },
+        { text: "10. Thiß║┐t lß║¡p bß║úng ─æß╗æi so├ít Excel: X├óy dß╗▒ng bß║úng t├¡nh Excel ph├ón loß║íi r├╡ r├áng theo ─æiß╗âm sß╗æ tin cß║¡y giß║úm dß║ºn ─æß╗â ─æ╞░a ra nhß║¡n x├⌐t khoa hß╗ìc ch├¡nh x├íc." },
+        { text: "11. Xuß║Ñt tß╗çp b├ío c├ío PDF: L╞░u bß║úng t├¡nh v├á kß║┐t luß║¡n thß║⌐m ─æß╗ïnh nguß╗ôn y khoa d╞░ß╗¢i dß║íng t├ái liß╗çu PDF hß╗ìc thuß║¡t ─æß╗â nß╗Öp minh chß╗⌐ng b├ái tß║¡p." }
+      ],
+      // Case 2 (B├ái 3)
+      [
+        { text: "1. ─É─âng nhß║¡p Google Gemini: Truy cß║¡p gemini.google.com v├á ─æ─âng nhß║¡p bß║▒ng t├ái khoß║ún VNU hoß║╖c c├í nh├ón." },
+        { text: "2. Khß╗ƒi tß║ío t├íc vß╗Ñ 1 (T├│m tß║»t Big Data): Nhß║¡p c├óu lß╗çnh c╞í bß║ún: 'H├úy t├│m tß║»t vß╗ü Big Data cho t├┤i.' v├á ph├ón t├¡ch phß║ún hß╗ôi d├ái d├▓ng, chung chung tß╗½ AI." },
+        { text: "3. Tß╗æi ╞░u h├│a c├óu lß╗çnh y tß║┐ lß╗¢n (T├íc vß╗Ñ 1 cß║úi tiß║┐n): Soß║ín thß║úo prompt CLEAR/CRAC g├ín vai tr├▓: 'Vß╗¢i vai tr├▓ l├á Chuy├¬n gia ph├ón t├¡ch dß╗» liß╗çu y tß║┐ lß╗¢n, h├úy t├│m tß║»t c├íc ─æß║╖c t├¡nh cß╗æt l├╡i 5Vs cß╗ºa Big Data d╞░ß╗¢i dß║íng bß║úng 2 cß╗Öt r├╡ r├áng, dß╗à hiß╗âu cho sinh vi├¬n n─âm nhß║Ñt ng├ánh Y D╞░ß╗úc.'" },
+        { text: "4. ─Éß╗æi so├ít chß║Ñt l╞░ß╗úng phß║ún hß╗ôi: ─É├ính gi├í bß║úng 5Vs tß╗½ Gemini cß║úi tiß║┐n, ghi nhß║¡n t├¡nh c├┤ ─æß╗ìng, dß╗à hiß╗âu cho sinh vi├¬n y d╞░ß╗úc v├á loß║íi bß╗Å ß║úo gi├íc th├┤ng tin." },
+        { text: "5. Khß╗ƒi tß║ío t├íc vß╗Ñ 2 (Giß║úi th├¡ch ANN): Nhß║¡p prompt ch╞░a tß╗æi ╞░u: 'Mß║íng n╞í-ron nh├ón tß║ío l├á g├¼?'" },
+        { text: "6. X├óy dß╗▒ng Prompt chuß╗ùi suy luß║¡n Chain-of-Thought (T├íc vß╗Ñ 2 cß║úi tiß║┐n): Nhß║¡p c├óu lß╗çnh h╞░ß╗¢ng dß║½n t╞░ duy: 'H├úy ─æ├│ng vai giß║úng vi├¬n C├┤ng nghß╗ç th├┤ng tin, giß║úi th├¡ch c╞í chß║┐ hoß║ít ─æß╗Öng cß╗ºa Mß║íng n╞í-ron nh├ón tß║ío (ANN) th├┤ng qua v├¡ dß╗Ñ ß║⌐n dß╗Ñ c├ích bß╗Ö n├úo nhß║¡n diß╗çn quß║ú t├ío qua 3 b╞░ß╗¢c suy luß║¡n Chain-of-Thought.'" },
+        { text: "7. Khß╗ƒi tß║ío t├íc vß╗Ñ 3 (Trß║»c nghiß╗çm ngoß║íi vi): Nhß║¡p prompt ban ─æß║ºu: 'Tß║ío 5 c├óu hß╗Åi trß║»c nghiß╗çm tin hß╗ìc.'" },
+        { text: "8. ├üp dß╗Ñng kß╗╣ thuß║¡t Few-shot Prompting (T├íc vß╗Ñ 3 cß║úi tiß║┐n): Cung cß║Ñp mß║½u c├óu hß╗Åi v├á ─æ├íp ├ín mß║½u chuß║⌐n s╞░ phß║ím ─æß╗â AI hß╗ìc v├á l├ám theo, ─æ╞░a ra bß╗Ö c├óu hß╗Åi ph├ón h├│a ─æß╗Ö kh├│ y tß║┐ k├¿m lß╗¥i giß║úi chi tiß║┐t." },
+        { text: "9. Chß╗Ñp ß║únh m├án h├¼nh minh chß╗⌐ng: Chß╗Ñp lß║íi c├íc cß║╖p hß╗Öi thoß║íi so s├ính (C╞í bß║ún vs Cß║úi tiß║┐n) tr├¬n giao diß╗çn tr├▓ chuyß╗çn Google Gemini." },
+        { text: "10. Xuß║Ñt tß╗çp t├ái liß╗çu b├ío c├ío: Tß╗òng hß╗úp bß║úng so s├ính, ph├ón t├¡ch sß╗▒ kh├íc biß╗çt vß╗ü cß║Ñu tr├║c phß║ún hß╗ôi v├á xuß║Ñt b├ío c├ío PDF tß╗æi ╞░u kß╗╣ nghß╗ç prompt." }
+      ],
+      // Case 3 (B├ái 4)
+      [
+        { text: "1. Th├ánh lß║¡p dß╗▒ ├ín nh├│m: Nh├│m VNU1001_E252023 x├íc ─æß╗ïnh chß╗º ─æß╗ü nghi├¬n cß╗⌐u: 'ß╗¿ng dß╗Ñng AI v├á Hß╗ìc m├íy trong quß║ún l├╜ rß╗æi loß║ín lipid m├íu & hß╗Öi chß╗⌐ng chuyß╗ân h├│a'." },
+        { text: "2. Thiß║┐t lß║¡p bß║úng Kanban tr├¬n Trello: Tß║ío bß║úng l├ám viß╗çc chung, mß╗¥i 5 th├ánh vi├¬n nh├│m tham gia." },
+        { text: "3. Ph├ón c├┤ng nhiß╗çm vß╗Ñ v├á Due-date tr├¬n Trello: Thiß║┐t lß║¡p c├íc danh s├ích: Cß║ºn l├ám (To Do), ─Éang l├ám (In Progress), ─Éang duyß╗çt (Review), ─É├ú xong (Done). G├ín thß║╗ cho tß╗½ng th├ánh vi├¬n, ─æß║╖t nh├ún m├áu v├á checklists." },
+        { text: "4. L├¬n lß╗ïch cuß╗Öc hß╗ìp ─æß╗ông bß╗Ö qua Zoom: Tß║ío li├¬n kß║┐t cuß╗Öc hß╗ìp Zoom hß╗ìc thuß║¡t ─æß╗ïnh kß╗│ 90 ph├║t." },
+        { text: "5. Thß║úo luß║¡n ─æß╗ông bß╗Ö v├á chia nh├│m phß╗Ñ: Bß║¡t Zoom Screen Sharing ─æß╗â duyß╗çt slide PowerPoint y khoa, sß╗¡ dß╗Ñng Zoom Breakout Rooms chia cß║╖p viß║┐t kß╗ïch bß║ún, v├á tß╗▒ ─æß╗Öng ghi bi├¬n bß║ún hß╗ìp bß║▒ng AI Companion." },
+        { text: "6. Khß╗ƒi tß║ío t├ái liß╗çu Google Docs ─æß╗ông cß╗Öng t├íc: Tß║ío tß╗çp Docs, ph├ón quyß╗ün chß╗ënh sß╗¡a cho c├íc th├ánh vi├¬n v├á t├¡ch hß╗úp Gemini hß╗ù trß╗ú ├╜ t╞░ß╗ƒng." },
+        { text: "7. Bi├¬n tß║¡p ch├⌐o bß║▒ng chß║┐ ─æß╗Ö Suggesting & Comments: Bß║¡t chß║┐ ─æß╗Ö Gß╗úi ├╜ ─æ├│ng g├│p (Suggesting) ─æß╗â bi├¬n soß║ín ch├⌐o nß╗Öi dung y hß╗ìc l├óm s├áng v├á sß╗¡ dß╗Ñng Comments trao ─æß╗òi c├íc ─æiß╗âm ch╞░a ─æß╗ông nhß║Ñt." },
+        { text: "8. Quß║ún l├╜ lß╗ïch sß╗¡ phi├¬n bß║ún (Version History): L╞░u vß║┐t c├íc phi├¬n bß║ún kß╗ïch bß║ún video y khoa lß╗¢n trong Google Docs ─æß╗â kiß╗âm so├ít ─æ├│ng g├│p cß╗ºa tß╗½ng th├ánh vi├¬n." },
+        { text: "9. Tß║ío kh├┤ng gian l╞░u trß╗» t├ái nguy├¬n Google Drive: Khß╗ƒi tß║ío th╞░ mß╗Ñc d├╣ng chung nh├│m, ph├ón quyß╗ün th├┤ng minh (Viewer/Editor) cho tß╗½ng th├ánh vi├¬n." },
+        { text: "10. Chuß║⌐n h├│a quy tß║»c ─æß║╖t t├¬n tß╗çp tin sß╗æ: ─Éß║╖t t├¬n tß╗çp theo quy chuß║⌐n nhß║Ñt qu├ín (v├¡ dß╗Ñ: Kß╗ïchBß║ún_Video_V1.pdf) ─æß╗â tß╗æi ╞░u h├│a l╞░u trß╗» v├á truy cß║¡p nhanh." },
+        { text: "11. Bß║úo mß║¡t t├ái khoß║ún ─æiß╗çn to├ín ─æ├ím m├óy: K├¡ch hoß║ít bß║úo mß║¡t x├íc thß╗▒c hai lß╗¢p (2FA) tr├¬n to├án bß╗Ö t├ái khoß║ún Google Drive ─æß╗â chß╗æng r├▓ rß╗ë dß╗» liß╗çu y hß╗ìc nh├│m." }
+      ],
+      // Case 4 (B├ái 5)
+      [
+        { text: "1. L├¬n ├╜ t╞░ß╗ƒng chiß║┐n dß╗ïch truyß╗ün th├┤ng y hß╗ìc: X├íc ─æß╗ïnh chß╗º ─æß╗ü: 'Sß╗æng Xanh trong Kß╗╖ nguy├¬n Sß╗æ - Dß║Ñu ch├ón carbon y hß╗ìc cß╗ºa AI'." },
+        { text: "2. Nghi├¬n cß╗⌐u sß╗æ liß╗çu carbon AI: Sß╗¡ dß╗Ñng Gemini thu thß║¡p sß╗æ liß╗çu ph├ít thß║úi n─âng l╞░ß╗úng huß║Ñn luyß╗çn m├┤ h├¼nh v├á n╞░ß╗¢c ti├¬u hao tß║ío video y khoa (Sora 2 ti├¬u thß╗Ñ 1 kWh & 4 l├¡t n╞░ß╗¢c)." },
+        { text: "3. ─Éß╗ông s├íng tß║ío nß╗Öi dung b├ái Blog 1000 tß╗½: Phß╗æi hß╗úp c├╣ng AI Gemini soß║ín thß║úo b├ái viß║┐t chuy├¬n s├óu vß╗ü l╞░ß╗úng r├íc thß║úi ─æiß╗çn tß╗¡ e-waste tß║íi Viß╗çt Nam (250.000 tß║Ñn v├áo n─âm 2025) v├á c├íc quy ─æß╗ïnh EPR mß╗¢i." },
+        { text: "4. Tß║ío h├¼nh ß║únh mß╗╣ thuß║¡t minh hß╗ìa bß║▒ng AI: Nhß║¡p m├┤ tß║ú tr├¬n c├┤ng cß╗Ñ Nano Banana ─æß╗â thiß║┐t kß║┐ bß╗⌐c hß╗ìa mß╗╣ thuß║¡t 'Futuristic workspace giao thoa thi├¬n nhi├¬n'." },
+        { text: "5. Thiß║┐t kß║┐ Infographic truyß╗ün th├┤ng tr├¬n Canva: Khß╗ƒi tß║ío tß╗çp thiß║┐t kß║┐ Infographic c├│ bß╗æ cß╗Ñc dß╗ìc tß╗æi ╞░u tr├¬n nß╗ün tß║úng Canva." },
+        { text: "6. ├üp dß╗Ñng quy tß║»c m├áu sß║»c (Color Scheme): Thiß║┐t lß║¡p bß║úng m├áu xanh l├í ─æß║¡m - trß║»ng l├ám m├áu chß╗º ─æß║ío ─æß╗â thß╗â hiß╗çn r├╡ n├⌐t ├╜ thß╗⌐c bß║úo vß╗ç m├┤i tr╞░ß╗¥ng bß╗ün vß╗»ng." },
+        { text: "7. Tß╗æi ╞░u h├│a ─æß╗Ö t╞░╞íng phß║ún (Contrast): ─Éiß╗üu chß╗ënh m├áu chß╗» viß║┐t hoa nß╗òi bß║¡t tr├¬n c├íc khß╗æi nß╗ün ─æß╗â ng╞░ß╗¥i ─æß╗ìc dß╗à d├áng qu├⌐t th├┤ng tin sß╗æ liß╗çu." },
+        { text: "8. ─Éß╗ïnh h╞░ß╗¢ng trß╗ìng l╞░ß╗úng thß╗ï gi├íc (Visual Weight): Ph├ón chia bß╗æ cß╗Ñc Infographic 3 phß║ºn c├ón ─æß╗æi: Sß╗æ liß╗çu ph├ít thß║úi AI -> Thß╗▒c trß║íng e-waste Viß╗çt Nam -> ─Éß╗ïa chß╗ë ─æiß╗âm thu gom miß╗àn ph├¡." },
+        { text: "9. Lß╗ông gh├⌐p ─æß╗ïa chß╗ë thu gom r├íc ─æiß╗çn tß╗¡ miß╗àn ph├¡ thß╗▒c tß║┐: ─É╞░a c├íc ─æß╗ïa chß╗ë uy t├¡n v├áo Infographic: 17 Trung Y├¬n 3 (H├á Nß╗Öi) hoß║╖c 82 B├á Huyß╗çn Thanh Quan (TP.HCM)." },
+        { text: "10. Xuß║Ñt bß║ún v├á ph├ón phß╗æi sß║ún phß║⌐m sß╗æ: Tß║úi xuß╗æng Infographic chß║Ñt l╞░ß╗úng cao (PNG) tß╗½ Canva, kß║┐t hß╗úp b├ái viß║┐t blog v├á h├¼nh ß║únh mß╗╣ thuß║¡t AI Banana ─æ─âng tß║úi truyß╗ün th├┤ng." }
+      ],
+      // Case 5 (B├ái 6)
+      [
+        { text: "1. Ph├ón t├¡ch ca bß╗çnh l├óm s├áng phß╗⌐c tß║íp: Tiß║┐p nhß║¡n bß╗çnh ├ín bß╗çnh nh├ón nß╗» 38 tuß╗òi chß║⌐n ─æo├ín Vi├¬m cß╗Öt sß╗æng d├¡nh khß╗¢p (AS)." },
+        { text: "2. Tra cß╗⌐u ph├íc ─æß╗ô ─æiß╗üu trß╗ï hß╗ìc thuß║¡t bß║▒ng AI: Sß╗¡ dß╗Ñng Perplexity AI theo kß╗╣ thuß║¡t Chain-of-Thought t├¼m kiß║┐m h╞░ß╗¢ng dß║½n ─æiß╗üu trß╗ï chuß║⌐n tß╗½ EULAR 2022 v├á ACR 2019." },
+        { text: "3. ─Éß╗æi so├ít H╞░ß╗¢ng dß║½n Bß╗Ö Y tß║┐: Tra cß╗⌐u v├á ─æß╗æi so├ít ch├⌐o trß╗▒c tiß║┐p vß╗¢i Quyß║┐t ─æß╗ïnh 361/Q─É-BYT n─âm 2014 cß╗ºa Bß╗Ö Y tß║┐ Viß╗çt Nam vß╗ü ─æiß╗üu trß╗ï bß╗çnh cß╗Öt sß╗æng ─æß╗â bß║úo ─æß║úm t├¡nh ph├íp l├╜ l├óm s├áng." },
+        { text: "4. Ph├ón t├¡ch t├¡nh an to├án cß╗ºa thuß╗æc sinh hß╗ìc: ─É├ính gi├í ─æß╗Ö an to├án cß╗ºa nh├│m thuß╗æc ß╗⌐c chß║┐ TNF ─æß╗æi vß╗¢i phß╗Ñ nß╗» trong ─æß╗Ö tuß╗òi sinh sß║ún muß╗æn mang thai." },
+        { text: "5. Ph├ít hiß╗çn lß╗ùi ß║úo gi├íc l├óm s├áng nguy hiß╗âm cß╗ºa AI: Thß╗▒c hiß╗çn quy tr├¼nh r├á so├ít ch├⌐o thß╗º c├┤ng ─æß╗â ph├ít hiß╗çn lß╗ùi ch├¿n k├╜ tß╗▒ ngoß║íi lai tiß║┐ng Trung 'σÅúµ£ì' do AI dß╗ïch thuß║¡t sai s├│t trong ph├íc ─æß╗ô thuß╗æc ti├¬m sinh hß╗ìc." },
+        { text: "6. Hiß╗çu ─æ├¡nh lß╗ùi dß╗ïch thuß║¡t y khoa: Chß╗ënh sß╗¡a thuß║¡t ngß╗» dß╗ïch sai, loß║íi bß╗Å ß║úo gi├íc th├┤ng tin tr├¬n c├íc ß║Ñn phß║⌐m y khoa tin hß╗ìc." },
+        { text: "7. Quß║ún l├╜ t├ái liß╗çu tr├¡ch dß║½n khoa hß╗ìc: Sß╗¡ dß╗Ñng phß║ºn mß╗üm Mendeley hoß║╖c Zotero ─æß╗â nhß║¡p v├á ─æß╗ïnh dß║íng nguß╗ôn t├ái liß╗çu tham khß║úo theo quy chuß║⌐n hß╗ìc thuß║¡t VNU." },
+        { text: "8. ─É├║c kß║┐t Bß╗Ö nguy├¬n tß║»c ─Éß║ío ─æß╗⌐c AI: Thiß║┐t lß║¡p bß╗Ö quy chuß║⌐n '7 Chß╗» V├áng cho D╞░ß╗úc s─⌐ Sß╗æ t╞░╞íng lai' (Sß╗⌐c khß╗Åe tr├¬n hß║┐t, Minh bß║ích nguß╗ôn gß╗æc, Kiß╗âm chß╗⌐ng ch├⌐o, Bß║úo mß║¡t dß╗» liß╗çu, Cß║ºm l├íi t╞░ duy, Cß║¡p nhß║¡t li├¬n tß╗Ñc, Sß╗¡ dß╗Ñng chß╗ìn lß╗ìc)." },
+        { text: "9. Thiß║┐t kß║┐ ß║Ñn phß║⌐m Infographic D╞░ß╗úc s─⌐ Sß╗æ: Sß╗¡ dß╗Ñng Canva tß╗òng hß╗úp ph├íc ─æß╗ô ─æiß╗üu trß╗ï AS v├á bß╗Ö nguy├¬n tß║»c 7 Chß╗» V├áng ─æß║ío ─æß╗⌐c AI th├ánh mß╗Öt thiß║┐t kß║┐ trß╗▒c quan." },
+        { text: "10. Ho├án thiß╗çn b├ío c├ío khoa hß╗ìc l├óm s├áng: Ho├án thiß╗çn b├ío c├ío ph├ón t├¡ch ca bß╗çnh k├¿m danh mß╗Ñc tr├¡ch dß║½n chuß║⌐n h├│a ─æß╗ïnh dß║íng PDF." }
+      ]
+    ]
